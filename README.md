@@ -1,4 +1,4 @@
-# Strata — Senior ML Backend & Scaling Engineering Challenge
+# Strata — ML Backend & Scaling Engineering Challenge
 
 Welcome! **Strata** is a multi-vertical ML stream processing backend. Incoming sensor and broadcast streams arrive across several product verticals (`stormwatch`, `maritime_radar`, `grid_telemetry`, `acoustic_array`), each defining its own multi-stage inference DAG, priority tier, and latency SLA.
 
